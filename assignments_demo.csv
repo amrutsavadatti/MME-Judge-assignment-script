@@ -1,0 +1,88 @@
+project,slot,closed_room,judge,type,availability,expertise,overlap
+3D Printer,M,FALSE,Judge E1,external,Both,"materials, robotics",1
+3D Printer,M,FALSE,Judge E10,external,Both,"biochemical, design, thermo",2
+3D Printer,M,FALSE,Judge E2,external,M,"design, thermo",2
+3D Printer,M,FALSE,Judge E4,external,Both,"design, materials",2
+3D Printer,M,FALSE,Judge E5,external,M,"design, robotics",1
+3D Printer,M,FALSE,Judge E7,external,Both,"biochemical, thermo",1
+3D Printer,M,FALSE,Judge E8,external,M,"design, materials",2
+3D Printer,M,FALSE,Prof I1,internal,Both,"design, materials, thermo",3
+3D Printer,M,FALSE,Prof I10,internal,Both,"materials, robotics",1
+3D Printer,M,FALSE,Prof I11,internal,M,"biochemical, thermo",1
+3D Printer,M,FALSE,Prof I13,internal,Both,"design, thermo",2
+3D Printer,M,FALSE,Prof I14,internal,Both,"biochemical, materials",1
+3D Printer,M,FALSE,Prof I2,internal,M,"materials, robotics",1
+3D Printer,M,FALSE,Prof I4,internal,Both,"design, robotics",1
+3D Printer,M,FALSE,Prof I5,internal,M,"materials, thermo",2
+3D Printer,M,FALSE,Prof I7,internal,Both,"biochemical, design",1
+3D Printer,M,FALSE,Prof I8,internal,M,"design, materials",2
+Autonomous Drone,A,FALSE,Judge E1,external,Both,"materials, robotics",2
+Autonomous Drone,A,FALSE,Judge E4,external,Both,"design, materials",1
+Autonomous Drone,A,FALSE,Judge E6,external,A,"materials, thermo",1
+Autonomous Drone,A,FALSE,Judge E9,external,A,"materials, robotics",2
+Autonomous Drone,A,FALSE,Prof I10,internal,Both,"materials, robotics",2
+Autonomous Drone,A,FALSE,Prof I12,internal,A,"design, materials",1
+Autonomous Drone,A,FALSE,Prof I14,internal,Both,"biochemical, materials",1
+Autonomous Drone,A,FALSE,Prof I4,internal,Both,"design, robotics",1
+Autonomous Drone,A,FALSE,Prof I6,internal,A,"biochemical, materials",1
+BioReactor,A,FALSE,Judge E10,external,Both,"biochemical, design, thermo",2
+BioReactor,A,FALSE,Judge E3,external,A,"biochemical, design",1
+BioReactor,A,FALSE,Judge E6,external,A,"materials, thermo",1
+BioReactor,A,FALSE,Judge E7,external,Both,"biochemical, thermo",2
+BioReactor,A,FALSE,Prof I13,internal,Both,"design, thermo",1
+BioReactor,A,FALSE,Prof I3,internal,A,"biochemical, thermo",2
+BioReactor,A,FALSE,Prof I6,internal,A,"biochemical, materials",1
+BioReactor,A,FALSE,Prof I7,internal,Both,"biochemical, design",1
+BioReactor,A,FALSE,Prof I9,internal,A,"design, thermo",1
+BioSensors,M,FALSE,Judge E10,external,Both,"biochemical, design, thermo",2
+BioSensors,M,FALSE,Judge E2,external,M,"design, thermo",1
+BioSensors,M,FALSE,Judge E4,external,Both,"design, materials",1
+BioSensors,M,FALSE,Judge E5,external,M,"design, robotics",1
+BioSensors,M,FALSE,Judge E7,external,Both,"biochemical, thermo",1
+BioSensors,M,FALSE,Judge E8,external,M,"design, materials",1
+BioSensors,M,FALSE,Prof I11,internal,M,"biochemical, thermo",1
+BioSensors,M,FALSE,Prof I4,internal,Both,"design, robotics",1
+BioSensors,M,FALSE,Prof I7,internal,Both,"biochemical, design",2
+BioSensors,M,FALSE,Prof I8,internal,M,"design, materials",1
+Composite Bridge,A,FALSE,Judge E1,external,Both,"materials, robotics",1
+Composite Bridge,A,FALSE,Judge E10,external,Both,"biochemical, design, thermo",1
+Composite Bridge,A,FALSE,Judge E3,external,A,"biochemical, design",1
+Composite Bridge,A,FALSE,Judge E4,external,Both,"design, materials",2
+Composite Bridge,A,FALSE,Judge E6,external,A,"materials, thermo",1
+Composite Bridge,A,FALSE,Judge E9,external,A,"materials, robotics",1
+Composite Bridge,A,FALSE,Prof I1,internal,Both,"design, materials, thermo",2
+Composite Bridge,A,FALSE,Prof I10,internal,Both,"materials, robotics",1
+Composite Bridge,A,FALSE,Prof I12,internal,A,"design, materials",2
+Composite Bridge,A,FALSE,Prof I13,internal,Both,"design, thermo",1
+Composite Bridge,A,FALSE,Prof I14,internal,Both,"biochemical, materials",1
+Composite Bridge,A,FALSE,Prof I4,internal,Both,"design, robotics",1
+Composite Bridge,A,FALSE,Prof I6,internal,A,"biochemical, materials",1
+Composite Bridge,A,FALSE,Prof I7,internal,Both,"biochemical, design",1
+Composite Bridge,A,FALSE,Prof I9,internal,A,"design, thermo",1
+Microfluidics CR,A,TRUE,Prof I1,internal,Both,"design, materials, thermo",2
+Microfluidics CR,A,TRUE,Prof I10,internal,Both,"materials, robotics",1
+Microfluidics CR,A,TRUE,Prof I12,internal,A,"design, materials",1
+Microfluidics CR,A,TRUE,Prof I14,internal,Both,"biochemical, materials",2
+Microfluidics CR,A,TRUE,Prof I3,internal,A,"biochemical, thermo",2
+Microfluidics CR,A,TRUE,Prof I6,internal,A,"biochemical, materials",2
+Microfluidics CR,A,TRUE,Prof I9,internal,A,"design, thermo",1
+RoboArm,M,FALSE,Judge E1,external,Both,"materials, robotics",2
+RoboArm,M,FALSE,Judge E10,external,Both,"biochemical, design, thermo",1
+RoboArm,M,FALSE,Judge E2,external,M,"design, thermo",1
+RoboArm,M,FALSE,Judge E4,external,Both,"design, materials",2
+RoboArm,M,FALSE,Judge E5,external,M,"design, robotics",2
+RoboArm,M,FALSE,Judge E8,external,M,"design, materials",2
+RoboArm,M,FALSE,Prof I1,internal,Both,"design, materials, thermo",2
+RoboArm,M,FALSE,Prof I10,internal,Both,"materials, robotics",2
+RoboArm,M,FALSE,Prof I13,internal,Both,"design, thermo",1
+RoboArm,M,FALSE,Prof I14,internal,Both,"biochemical, materials",1
+RoboArm,M,FALSE,Prof I2,internal,M,"materials, robotics",2
+RoboArm,M,FALSE,Prof I4,internal,Both,"design, robotics",2
+RoboArm,M,FALSE,Prof I5,internal,M,"materials, thermo",1
+RoboArm,M,FALSE,Prof I8,internal,M,"design, materials",2
+WindTunnel CR,M,TRUE,Prof I1,internal,Both,"design, materials, thermo",2
+WindTunnel CR,M,TRUE,Prof I11,internal,M,"biochemical, thermo",1
+WindTunnel CR,M,TRUE,Prof I13,internal,Both,"design, thermo",2
+WindTunnel CR,M,TRUE,Prof I5,internal,M,"materials, thermo",1
+WindTunnel CR,M,TRUE,Prof I7,internal,Both,"biochemical, design",1
+WindTunnel CR,M,TRUE,Prof I8,internal,M,"design, materials",1
